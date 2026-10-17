@@ -44,19 +44,33 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/678fdb05-31cb-4b51-bb60-37c9d26e462d" />
+
  
 
 
 b.  KCL:
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/8780281b-7977-48f7-a60c-b0dcc03da329" />
+
  
 
 Calculation:
 
 a.   KVL:
+<img width="1102" height="1296" alt="image" src="https://github.com/user-attachments/assets/0b2b7856-3b3a-48af-abb1-624a30643f0d" />
+
  
 
 
 b.  KCL:
+<img width="1014" height="1600" alt="image" src="https://github.com/user-attachments/assets/ae3c8d2e-d15c-462d-b5f4-e344731a9a30" />
+
+
+
+
+
+
+
 
 
 
@@ -64,13 +78,28 @@ b.  KCL:
 Tabulation:
 
 a.   KVL:
+
+<img width="1599" height="833" alt="image" src="https://github.com/user-attachments/assets/48ba13f8-5350-4b42-8308-f7e9ad38dd66" />
+
  
 
 
 b.  KCL:
 
+<img width="1600" height="815" alt="image" src="https://github.com/user-attachments/assets/8c7c4a47-7a2b-477e-b017-7085d72c067c" />
+
 
 
 RESULT:
+KVL:
+<img width="1726" height="702" alt="BEE_project1" src="https://github.com/user-attachments/assets/29a2f3ad-bc7e-4d5c-9c4a-c0c39b980471" />
+
+
+
+
+KCL:
+<img width="1920" height="1080" alt="beePROJECT1" src="https://github.com/user-attachments/assets/f8b9db51-a065-487e-bf6f-687f9caee4ec" />
+
+
 
 Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
