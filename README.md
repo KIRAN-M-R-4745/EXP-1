@@ -1,4 +1,7 @@
 # EXP-1
+| **Name:** | KIRAN| **Reg. No.:** |26016835 |
+|---|---|---|---|
+| **Date:** |5/12/2026 | **Batch / Section:** |26ODJ102 |
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
